@@ -1,0 +1,19 @@
+# [See full, up-to-date template at: https://github.com/github/gitignore/blob/main/Unity.gitignore]
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.suo
+*.tmp
+*.unitypackage
+**/[Pp]olygonSciFiCity/
+**/[Cc]at_Imported/
