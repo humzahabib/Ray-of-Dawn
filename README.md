@@ -8,7 +8,7 @@ A story-driven fantasy adventure game built in Unity for CS452 (Computer Graphic
 
 ---
 
-## 🎮 Gameplay Overview
+## 🎮 Gameplay Overview 
 
 Ray of Dawn blends parkour traversal with light-based puzzle solving across two levels. In human form, you wall-run and double-jump across rooftops. In cat form, you walk on beams of light inaccessible to humans. The two forms must be used in tandem to progress through the city and uncover the villain behind *Operation Me-ouch* — the extermination of all stray cats.
 
